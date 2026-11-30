@@ -11,7 +11,6 @@
 	<link rel="icon" href="images/favicon.ico" type="image/x-icon">
 	<script src="script/home-theme.js"></script>
 	<script src="script/home-nav.js" defer></script>
-	<script type="module" src="script/account.js"></script>
 	<script type="module" src="script/bugguesser-archive.js"></script>
 </head>
 
@@ -27,30 +26,12 @@
 						<a class="dropdown-link" href="bugguesser-archive.html" aria-current="page">Bugguesser Archive</a>
 					</div>
 				</details>
-				<button class="account-nav-button" id="accountToggle" type="button">Sign in</button>
 				<button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
 					<img id="themeIcon" src="images/moon.svg" alt="" aria-hidden="true">
 				</button>
 			</div>
 		</nav>
 	</header>
-	<dialog class="account-dialog" id="accountDialog" aria-labelledby="accountDialogTitle">
-		<div class="account-dialog-heading">
-			<h2 id="accountDialogTitle">Sign in</h2>
-			<button class="account-dialog-close" id="accountClose" type="button">Close</button>
-		</div>
-		<p class="account-dialog-description" id="accountDialogDescription"></p>
-		<form class="account-form" id="accountForm">
-			<label for="accountEmail">Email</label>
-			<input id="accountEmail" name="email" type="email" autocomplete="email" required>
-			<label for="accountPassword">Password</label>
-			<input id="accountPassword" name="password" type="password" autocomplete="current-password" minlength="6" required>
-			<button class="account-submit" id="accountSubmit" type="submit">Sign in</button>
-		</form>
-		<button class="account-mode-toggle" id="accountModeToggle" type="button">Create an account</button>
-		<p class="account-message" id="accountMessage" role="status" aria-live="polite"></p>
-	</dialog>
-	<p class="account-notice" id="accountNotice" role="status" aria-live="polite" hidden></p>
 	<main class="game-shell archive-shell">
 		<section class="game-heading" aria-labelledby="archiveTitle">
 			<h1 id="archiveTitle">Teacher's Archives</h1>
@@ -78,7 +59,7 @@
 
 		<section class="archive-challenge-options" id="archiveChallengeOptions" aria-labelledby="selectedDateTitle" hidden>
 			<h2 id="selectedDateTitle"></h2>
-			<p>Choose a mode to replay. Progress is kept in this browser session only and is never synced to an account.</p>
+			<p>Choose a mode to replay. Progress is kept in this browser session only.</p>
 			<div class="archive-mode-list" id="archiveModeList"></div>
 		</section>
 	</main>
